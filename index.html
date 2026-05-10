@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="DANIL FATKULIN">
+    <title>Bear Ninja Hunter</title>
+</head>
+<body>
+
+    <!-- paragraphs will display the game results on the page -->
+    <p id="playerResult">Waiting for player choice...</p>
+    <p id="computerResult">Waiting for computer choice...</p>
+
+    <script>
+        // Ask the player for their name
+        let playerName = prompt('Welcome to Bear Hunter Ninja! Please enter your name to get started:');
+
+        // Greet the player by name using alert
+        alert('Hi ' + playerName + ' Let\'s Play!!');
+
+        // Ask the player for their choice
+        let playerChoice = prompt('Who are you: Bear, Ninja, or Hunter?');
+
+        // Computer choice is hard-coded to Bear for this version
+        const computerChoice = 'Bear';
+
+        // Build the result messages using template literals
+        let playerMessage = `${playerName}, You picked ${playerChoice}!`;
+        let computerMessage = `The computer picked ${computerChoice}!`;
+
+        // Output results to the HTML page
+        document.getElementById('playerResult').innerHTML = playerMessage;
+        document.getElementById('computerResult').innerHTML = computerMessage;
+
+        // Output results to the browser console
+        console.log(playerMessage);
+        console.log(computerMessage);
+    </script>
+
+</body>
+</html>
